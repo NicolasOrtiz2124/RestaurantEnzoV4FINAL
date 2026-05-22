@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/RestaurantEnzo_v4/api-gateway/pom.xml" />
+        <option value="$PROJECT_DIR$/RestaurantEnzo_v4/autenticacion-service/pom.xml" />
+        <option value="$PROJECT_DIR$/RestaurantEnzo_v4/clientes-service/pom.xml" />
+        <option value="$PROJECT_DIR$/RestaurantEnzo_v4/config-server/pom.xml" />
+        <option value="$PROJECT_DIR$/RestaurantEnzo_v4/empleados-service/pom.xml" />
+        <option value="$PROJECT_DIR$/RestaurantEnzo_v4/envios-service/pom.xml" />
+        <option value="$PROJECT_DIR$/RestaurantEnzo_v4/eureka-service/pom.xml" />
+        <option value="$PROJECT_DIR$/RestaurantEnzo_v4/inventario-service/pom.xml" />
+        <option value="$PROJECT_DIR$/RestaurantEnzo_v4/locales-service/pom.xml" />
+        <option value="$PROJECT_DIR$/RestaurantEnzo_v4/pagos-service/pom.xml" />
+        <option value="$PROJECT_DIR$/RestaurantEnzo_v4/pedidos-service/pom.xml" />
+        <option value="$PROJECT_DIR$/RestaurantEnzo_v4/productos-service/pom.xml" />
+        <option value="$PROJECT_DIR$/RestaurantEnzo_v4/reservas-service/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="loom-ea-25" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>
